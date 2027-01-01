@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:40:00+03:30",
+  "updatedAt": "2027-01-01T10:18:29.370Z",
   "site": {
     "name": "آزمایشگاه بازی‌های رایانه‌ای",
     "englishName": "COMPUTER GAMES LAB — CUIR",
@@ -36,7 +36,17 @@
   "people": {
     "resident": [],
     "visiting": [],
-    "students": [],
+    "students": [
+      {
+        "id": "ppl_mycuadbi_pe79j5",
+        "name": "علی دنیادوست",
+        "role": "دانشجو 404",
+        "focus": "گیم دیزاین/ یونیتی دولوپر",
+        "email": "alidonia1380@gmail.com",
+        "website": "https://github.com/AliDonya23t",
+        "avatar": "assets/uploads/avatar-mycua8yw-6m6c.webp"
+      }
+    ],
     "alumni": []
   },
   "equipment": [],
