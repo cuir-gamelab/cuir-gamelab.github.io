@@ -1,0 +1,22 @@
+{
+  "name": "آزمایشگاه بازی‌های رایانه‌ای | دانشگاه جامع انقلاب اسلامی",
+  "short_name": "CUIR GameLab",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#162B4D",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

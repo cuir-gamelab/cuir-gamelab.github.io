@@ -81,6 +81,7 @@ export function renderHeaderAndFooter(content, pendingUploads) {
 
   if (brandMark) {
     const logoUrl = resolveAssetUrl(content.site.logo, { pendingUploads });
+    brandMark.classList.toggle('brand__mark--img', Boolean(logoUrl));
     if (logoUrl) {
       brandMark.innerHTML = `<img src="${escapeHtml(logoUrl)}" alt="${escapeHtml(content.site.name)}">`;
     } else {
