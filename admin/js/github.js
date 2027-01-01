@@ -8,7 +8,7 @@ const API_BASE = 'https://api.github.com';
 const CONTENT_PATH = 'data/content.json';
 
 export function detectRepoFromLocation() {
-  const fallback = { owner: 'AliDonya23t', repo: 'GameLab', branch: 'main' };
+  const fallback = { owner: 'cuir-gamelab', repo: 'cuir-gamelab.github.io', branch: 'main' };
   try {
     const host = window.location.hostname;
     const pathParts = window.location.pathname.split('/').filter(Boolean);

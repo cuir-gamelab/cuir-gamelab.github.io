@@ -2,8 +2,8 @@
 
 وب‌سایت رسمی و پنل مدیریت اختصاصی آزمایشگاه بازی‌های رایانه‌ای (مبتنی بر سرویس GitHub Pages، بدون نیاز به سرور یا بیلد).
 
-- **آدرس سایت اصلی:** `https://AliDonya23t.github.io/GameLab/`
-- **آدرس پنل مدیریت:** `https://AliDonya23t.github.io/GameLab/admin/`
+- **آدرس سایت اصلی:** `https://cuir-gamelab.github.io/`
+- **آدرس پنل مدیریت:** `https://cuir-gamelab.github.io/admin/`
 
 ---
 
@@ -23,24 +23,25 @@
 
 ## گام ۱: فعال‌سازی GitHub Pages
 
-1. وارد مخزن `https://github.com/AliDonya23t/GameLab` شوید.
+1. وارد مخزن `https://github.com/cuir-gamelab/cuir-gamelab.github.io` شوید.
 2. به بخش **Settings** و سپس از منوی سمت چپ به **Pages** بروید.
 3. در قسمت **Build and deployment → Source** گزینه‌ی **Deploy from a branch** را انتخاب کنید.
 4. شاخه را روی **main** و پوشه را روی **/ (root)** بگذارید و **Save** را بزنید.
-5. پس از ۱ دقیقه، آدرس سایت شما در بالای همین صفحه نمایش داده می‌شود.
+5. پس از ۱ دقیقه سایت روی `https://cuir-gamelab.github.io/` فعال می‌شود.
 
 ---
 
-## گام ۲: ساخت توکن ورود به پنل مدیریت (Fine-grained PAT)
+## گام ۲: ساخت توکن ورود به پنل مدیریت روی Organization (Fine-grained PAT)
 
 هر مدیر (شما یا همکارانتان) با توکن شخصی خودش وارد `/admin/` می‌شود:
 
 1. در گیت‌هاب روی عکس پروفایل خود بزنید و به **Settings** بروید.
 2. در پایین منوی سمت چپ، وارد **Developer settings → Personal access tokens → Fine-grained tokens** شوید.
-3. دکمه‌ی **Generate new token** را بزنید و نامی مثل `GameLab Admin` انتخاب کنید.
-4. در بخش **Repository access** گزینه‌ی **Only select repositories** را بزنید و فقط مخزن `GameLab` را انتخاب کنید.
-5. در بخش **Permissions → Repository permissions**، مجوز **Contents** را روی **Read and write** قرار دهید.
-6. دکمه‌ی **Generate token** را بزنید و کد تولیدشده را کپی کرده و در صفحه‌ی ورود `/admin/` وارد کنید.
+3. دکمه‌ی **Generate new token** را بزنید و نامی مثل `CUIR GameLab Admin` انتخاب کنید.
+4. **مهم:** در بخش **Resource owner** به‌جای اکانت شخصی، سازمان **`cuir-gamelab`** را انتخاب کنید.
+5. در بخش **Repository access** گزینه‌ی **Only select repositories** را بزنید و فقط مخزن `cuir-gamelab.github.io` را انتخاب کنید.
+6. در بخش **Permissions → Repository permissions**، مجوز **Contents** را روی **Read and write** قرار دهید.
+7. دکمه‌ی **Generate token** را بزنید و کد تولیدشده را کپی کرده و در صفحه‌ی ورود `https://cuir-gamelab.github.io/admin/` وارد کنید.
 
 > توکن شما تنها در مرورگر دستگاه خودتان ذخیره می‌شود و هیچ‌جا در مخزن گیت‌هاب ثبت نمی‌گردد.
 
@@ -48,9 +49,9 @@
 
 ## گام ۳: افزودن مدیر همکار (Collaborator)
 
-1. در مخزن گیت‌هاب به مسیر **Settings → Collaborators** بروید.
-2. دکمه‌ی **Add people** را بزنید و نام کاربری گیت‌هاب همکار خود را اضافه کنید.
-3. پس از پذیرش دعوت توسط همکار، او نیز با ساخت یک Fine-grained PAT (طبق گام ۲) روی همین مخزن `GameLab` می‌تواند وارد `/admin/` شود و محتوا را ویرایش و منتشر کند.
+1. در مخزن `cuir-gamelab.github.io` به مسیر **Settings → Collaborators and teams** بروید.
+2. با دکمه‌ی **Add people** نام کاربری گیت‌هاب همکار را با سطح دسترسی **Write** اضافه کنید.
+3. پس از پذیرش دعوت، او نیز طبق گام ۲ (با انتخاب `Resource owner: cuir-gamelab`) توکن شخصی خودش را می‌سازد و وارد `/admin/` می‌شود.
 4. پنل مدیریت پیش از هر انتشار به‌طور خودکار تداخل هم‌زمان (SHA) را بررسی می‌کند تا تغییرات دو مدیر روی هم نرود.
 
 ---
